@@ -16,6 +16,7 @@
   - [Optimizing prompts to improve generated code for Software Engineers](https://conf.researchr.org/details/icsme-2025/icsme-2025-nier/9/Prompting-Matters-Assessing-the-Effect-of-Prompting-Techniques-on-LLM-Generated-Clas)
   - [Biofeedback Walker](https://bmerit.vercel.app/projects/cyberstride)
   - [Sandoz Intent Based Chatbot](https://www.concordia.ca/news/stories/2024/09/04/gina-cody-school-researcher-looks-to-transform-drug-related-inquiries-with-ai-driven-chatbots.html)
+  - [Equilibria Balance Tracking Smart Scale](https://github.com/equilibria-team)
   - [IMU Based Crash Detector](https://github.com/SenorYuen/CrashDetector)
   - [Universal TV Remote for Dementia Patients](https://bmerit.vercel.app/projects/tv-remote)
   - Gait and Joint Angle Feedback Device
