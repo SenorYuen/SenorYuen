@@ -3,7 +3,18 @@
 [![Email](https://img.shields.io/badge/Email-Contact-yellow?style=flat&logo=gmail)](mailto:adam.yuen@ucalgary.ca)
 
 ## About me
-- **Education**: University of Calgary, Class of 2027
+Hi I'm Adam! I do a lot of embedded things, but I'm interested in building software systems and products that make a difference in people's lives. 
+
+- **Projects I've worked on**:
+  - [Optimizing prompts to improve generated code for Software Engineers](https://conf.researchr.org/details/icsme-2025/icsme-2025-nier/9/Prompting-Matters-Assessing-the-Effect-of-Prompting-Techniques-on-LLM-Generated-Clas)
+  - [Biofeedback Walker](https://bmerit.vercel.app/projects/cyberstride)
+  - [Sandoz Intent-Based Chatbot](https://www.concordia.ca/news/stories/2024/09/04/gina-cody-school-researcher-looks-to-transform-drug-related-inquiries-with-ai-driven-chatbots.html)
+  - [Equilibria Balance Tracking Smart Scale](https://github.com/equilibria-team)
+  - [IMU Based Crash Detector](https://github.com/SenorYuen/CrashDetector)
+  - [Universal TV Remote for Dementia Patients](https://bmerit.vercel.app/projects/tv-remote)
+  - Gait and Joint Angle Feedback Device
+  - Augmenting NLU data using ChatGPT
+
 - **Languages & Tools**: 
   - ![Python](https://img.shields.io/badge/Python-ffde57?style=for-the-badge&labelColor=474747&logo=python&logoColor=4584b6)
   ![C](https://img.shields.io/badge/C-004482?style=for-the-badge&labelColor=474747&logo=c&logoColor=649AD2)
@@ -12,15 +23,6 @@
   ![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&labelColor=474747&logo=javascript&logoColor=f7df1e)
   ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&labelColor=474747&logo=html5&logoColor=E34F26)
   ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&labelColor=474747&logo=css3&logoColor=1572B6)
-- **Projects I've worked on**:
-  - [Optimizing prompts to improve generated code for Software Engineers](https://conf.researchr.org/details/icsme-2025/icsme-2025-nier/9/Prompting-Matters-Assessing-the-Effect-of-Prompting-Techniques-on-LLM-Generated-Clas)
-  - [Biofeedback Walker](https://bmerit.vercel.app/projects/cyberstride)
-  - [Sandoz Intent Based Chatbot](https://www.concordia.ca/news/stories/2024/09/04/gina-cody-school-researcher-looks-to-transform-drug-related-inquiries-with-ai-driven-chatbots.html)
-  - [Equilibria Balance Tracking Smart Scale](https://github.com/equilibria-team)
-  - [IMU Based Crash Detector](https://github.com/SenorYuen/CrashDetector)
-  - [Universal TV Remote for Dementia Patients](https://bmerit.vercel.app/projects/tv-remote)
-  - Gait and Joint Angle Feedback Device
-  - Augmenting NLU data using ChatGPT
   
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SenorYuen&hide_progress=false&theme=dark&layout=compact)
 
